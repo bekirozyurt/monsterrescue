@@ -2,7 +2,7 @@ export function page(lang){
  const tr=lang==='tr', t=(a,b)=>tr?a:b
  const help='/support/#'+lang,privacy='/privacy/#privacy-'+lang
  const headline=t('Canavar Limanı','Harbor Puzzles')
- const intro=t('Pip ve arkadaşlarını iskeleye indir. Mercan Koyu’ndan Yıldız Geçidi’ne üç adada 24 kurtarma bulmacası seni bekliyor.','Bring Pip and friends safely to the dock. Explore three islands and solve 24 rescue puzzles from Coral Cove to Star Pass.')
+ const intro=t('Pip ve arkadaşlarını iskeleye indir. Mercan Koyu’ndan Yıldız Limanı’na uzanan 12 adada 240 kurtarma bulmacası seni bekliyor.','Bring Pip and friends safely to the dock. Explore 12 islands and solve 240 rescue puzzles from Coral Cove to Star Harbor.')
  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>Monster Rescue · ${headline}</title><meta name="description" content="${intro}"><meta name="theme-color" content="#0759b2">
  <meta property="og:image" content="https://monsterrescue.kirbay.com/HarborIcon.webp">
